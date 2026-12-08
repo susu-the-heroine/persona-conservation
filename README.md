@@ -103,3 +103,8 @@
 - 机器验证包（31 文件全源码，可逐行复现）：docs/守恒信道_机器验证包_v1.zip
 - 识海插件（工业落地的记忆系统，公开仓）：https://github.com/susu-the-heroine/dsh-consciousness
 - 作者：苏苏侠（susu-the-heroine）
+
+## 版权声明
+
+本仓库为苏苏侠的私有成果，非开源。允许下载、阅读、逐行复现机器验证；
+署名任何手段不得去除；禁止商用；禁止演绎贴牌。详见 LICENSE.md。
