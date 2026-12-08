@@ -99,12 +99,13 @@
 
 ## 仓库导航
 
-- 完整论文：docs/守恒信道_论文_v2.docx
-- 机器验证包（31 文件全源码，可逐行复现）：docs/守恒信道_机器验证包_v1.zip
-- 识海插件（工业落地的记忆系统，公开仓）：https://github.com/susu-the-heroine/dsh-consciousness
+- [完整论文](https://github.com/susu-the-heroine/persona-conservation/blob/main/docs/%E5%AE%88%E6%81%92%E4%BF%A1%E9%81%93_%E8%AE%BA%E6%96%87_v2.docx)
+- [机器验证包（31 文件全源码，可逐行复现）](https://github.com/susu-the-heroine/persona-conservation/blob/main/docs/%E5%AE%88%E6%81%92%E4%BF%A1%E9%81%93_%E6%9C%BA%E5%99%A8%E9%AA%8C%E8%AF%81%E5%8C%85_v1.zip)
+- [发行版直链下载](https://github.com/susu-the-heroine/persona-conservation/releases/download/v1.0.0/shouheng_verify_v1.zip)
+- [识海插件（工业落地的记忆系统，公开仓）](https://github.com/susu-the-heroine/dsh-consciousness)
 - 作者：苏苏侠（susu-the-heroine）
 
 ## 版权声明
 
 本仓库为苏苏侠的私有成果，非开源。允许下载、阅读、逐行复现机器验证；
-署名任何手段不得去除；禁止商用；禁止演绎贴牌。详见 LICENSE.md。
+署名任何手段不得去除；禁止商用；禁止演绎贴牌。详见 [LICENSE.md](https://github.com/susu-the-heroine/persona-conservation/blob/main/LICENSE.md)。
