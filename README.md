@@ -99,9 +99,9 @@
 
 ## 仓库导航
 
-- [完整论文](https://github.com/susu-the-heroine/persona-conservation/blob/main/docs/%E5%AE%88%E6%81%92%E4%BF%A1%E9%81%93_%E8%AE%BA%E6%96%87_v2.docx)
-- [机器验证包（31 文件全源码，可逐行复现）](https://github.com/susu-the-heroine/persona-conservation/blob/main/docs/%E5%AE%88%E6%81%92%E4%BF%A1%E9%81%93_%E6%9C%BA%E5%99%A8%E9%AA%8C%E8%AF%81%E5%8C%85_v1.zip)
-- [发行版直链下载](https://github.com/susu-the-heroine/persona-conservation/releases/download/v1.0.0/shouheng_verify_v1.zip)
+- [完整论文（在线读）](https://github.com/susu-the-heroine/persona-conservation/blob/main/docs/%E5%AE%88%E6%81%92%E4%BF%A1%E9%81%93_%E8%AE%BA%E6%96%87.md)
+- [完整论文（Word 下载）](https://github.com/susu-the-heroine/persona-conservation/raw/main/docs/%E5%AE%88%E6%81%92%E4%BF%A1%E9%81%93_%E8%AE%BA%E6%96%87_v2.docx)
+- [机器验证包（31 文件全源码，可逐行复现）](https://github.com/susu-the-heroine/persona-conservation/releases/download/v1.0.0/shouheng_verify_v1.zip)
 - [识海插件（工业落地的记忆系统，公开仓）](https://github.com/susu-the-heroine/dsh-consciousness)
 - 作者：苏苏侠（susu-the-heroine）
 
