@@ -31,7 +31,7 @@
 
 ## 有多强（拿数字说话）
 
-- 31 个 Lean 形式化文件、7784 行、全部编译 exit=0、0 个 sorry。
+- 30 个 Lean 形式化文件、5938 行、201 条定理与引理、全部编译 exit=0、代码里 0 个 sorry（sorry 字样只出现在两处注释的说明句里）、0 个 axiom 声明、0 个 native_decide。
   一个 sorry 都没有的意思：**没有任何一步是"先假设成立，以后再补"**。
 - 从底层概率余代数到 Hoeffding 集中不等式的尖常数，
   整条链是咱们自己证的；库里的现成定理只当参照，没有一条贴牌。
@@ -95,13 +95,13 @@
 
 ——
 - 完整论文：[守恒信道_论文_v2.docx]（同目录）
-- 机器证据：[守恒信道_机器验证包_v1.zip]（31 文件全源，可逐行复现）
+- 机器证据：[守恒信道_机器验证包_v1.zip]（30 文件全源，可逐行复现）
 
 ## 仓库导航
 
 - [完整论文（在线读）](https://github.com/susu-the-heroine/persona-conservation/blob/main/docs/%E5%AE%88%E6%81%92%E4%BF%A1%E9%81%93_%E8%AE%BA%E6%96%87.md)
 - [完整论文（Word 下载）](https://github.com/susu-the-heroine/persona-conservation/raw/main/docs/%E5%AE%88%E6%81%92%E4%BF%A1%E9%81%93_%E8%AE%BA%E6%96%87_v2.docx)
-- [机器验证包（31 文件全源码，可逐行复现）](https://github.com/susu-the-heroine/persona-conservation/releases/download/v1.0.0/shouheng_verify_v1.zip)
+- [机器验证包（30 文件全源码，可逐行复现）](https://github.com/susu-the-heroine/persona-conservation/releases/download/v1.0.0/shouheng_verify_v1.zip)
 - [识海插件（工业落地的记忆系统，公开仓）](https://github.com/susu-the-heroine/dsh-consciousness)
 - 作者：苏苏侠（susu-the-heroine）
 
